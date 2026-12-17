@@ -1,0 +1,68 @@
+{
+  "config": {
+    "model": "yolov8s",
+    "imgsz": 640,
+    "epochs": 50,
+    "batch": 16,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "lrf": 0.01,
+    "patience": 15,
+    "fraction": 1.0,
+    "seed": 42,
+    "deterministic": true,
+    "workers": 2
+  },
+  "train_args": {
+    "data": "VisDrone.yaml",
+    "epochs": "50",
+    "imgsz": "640",
+    "batch": "16",
+    "optimizer": "AdamW",
+    "lr0": "0.001",
+    "lrf": "0.01",
+    "patience": "15",
+    "fraction": "1.0",
+    "seed": "42",
+    "deterministic": "True",
+    "workers": "2",
+    "device": "0",
+    "project": "/content/runs",
+    "name": "visdrone_ft",
+    "exist_ok": "True",
+    "plots": "True"
+  },
+  "eval": {
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300
+  },
+  "crowd_threshold": 50,
+  "class_map_visdrone_to_common": {
+    "0": 0,
+    "1": 0,
+    "2": 1,
+    "3": 2,
+    "4": 2,
+    "5": 5,
+    "8": 4,
+    "9": 3
+  },
+  "class_map_coco_to_common": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "5": 4,
+    "7": 5
+  },
+  "split_sizes": {
+    "train": 6471,
+    "val": 548,
+    "test": 1610
+  },
+  "ultralytics": "8.4.239",
+  "torch": "2.14.1+cu130",
+  "python": "3.13.18",
+  "gpu": "Tesla T4"
+}
