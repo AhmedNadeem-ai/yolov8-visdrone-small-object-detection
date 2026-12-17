@@ -153,8 +153,7 @@ YOLOv8-VisDrone/
 
 ## Academic Context
 
-
 This project was developed for the course **AI375 – Computer Vision** at **UMT**.
   
-* ** Term:**  Spring 2025 — 4th Semester
+* **Term:**  Fall 2026 — 7th Semester
 * **Objective:** Compare pretrained and fine-tuned YOLOv8 performance, with particular emphasis on small-object detection in aerial imagery.
